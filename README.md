@@ -120,17 +120,6 @@ cd client && npm run dev
 | `GET` | `/api/incidents/alerts` | List recent alerts |
 | `GET` | `/api/health` | Server health check |
 
-### WebSocket Events
-
-| Event | Direction | Description |
-|-------|----------|-------------|
-| `initial-state` | Server → Client | Full state on connect |
-| `metrics-update` | Server → Client | Real-time metrics snapshot (every 1.5s) |
-| `new-alert` | Server → Client | New alert generated |
-| `new-incident` | Server → Client | Incident flagged by any client |
-| `request-session` | Client → Server | Request full session history |
-| `session-detail` | Server → Client | Response with full metrics history |
-
 ## Simulator Profiles
 
 The Stream Simulator models four realistic IRL streaming scenarios:
@@ -185,7 +174,7 @@ streamops/
 
 ## AI-Assisted Development
 
-This project was developed with AI-assisted tooling (Claude) for rapid prototyping and iteration. AI was used for code generation, architecture planning, and documentation — with manual review and refinement throughout. I believe AI tools like Claude and Cursor are force multipliers for shipping quality software faster, and I integrate them into my daily development workflow.
+This project was developed with AI-assisted tooling (Claude) for rapid prototyping and iteration.
 
 ## Future Enhancements
 
